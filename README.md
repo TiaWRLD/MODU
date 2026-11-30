@@ -1,4 +1,4 @@
-# my-editor
+# MODU
 
 Editor di codice modulare, leggero e multipiattaforma, trasformabile in IDE
 specializzati tramite estensioni e profili.
